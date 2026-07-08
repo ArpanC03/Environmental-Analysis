@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>IoT Air Quality Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head><body>
+<header><h1>IoT Air Quality Monitoring System</h1><p>ESP32 • MQ135 • DHT22</p></header>
+<div class="grid">
+<div class="card"><h3>Temperature</h3><div id="temp">--</div></div>
+<div class="card"><h3>Humidity</h3><div id="hum">--</div></div>
+<div class="card"><h3>Gas Index</h3><div id="gas">--</div></div>
+<div class="card"><h3>Relative Index</h3><div id="rel">--</div></div>
+<div class="card status"><h3>Air Quality</h3><div id="quality">--</div></div>
+</div>
+<canvas id="chart"></canvas>
+<footer>Designed by Arpan Chatterjee • 2026</footer>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body></html>
